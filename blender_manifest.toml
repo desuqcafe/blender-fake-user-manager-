@@ -1,0 +1,35 @@
+schema_version = "1.0.0"
+
+# Extension metadata
+id = "data_guardian"
+version = "1.1.0"
+name = "Data Guardian"
+tagline = "Protect animations, materials, and data from Blender's orphan purge"
+maintainer = "desuqcafe"
+type = "add-on"
+
+# Tags for categorization
+tags = ["System", "Pipeline", "Animation"]
+
+# Blender version compatibility
+blender_version_min = "4.2.0"
+
+# License (SPDX format)
+license = [
+    "SPDX:MIT",
+]
+
+# Copyright notice
+copyright = [
+    "desuqcafe",
+]
+
+# Build configuration
+[build]
+paths_exclude_pattern = [
+    "__pycache__/",
+    "*.pyc",
+    ".git/",
+    ".gitignore",
+    "*.blend1",
+]
